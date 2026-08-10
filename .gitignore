@@ -1,0 +1,8 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.venv-1/
+.env
